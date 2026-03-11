@@ -1,0 +1,19 @@
+# Arduino
+*.tmp
+*.bak
+*.pde
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+build/
+tmp/
